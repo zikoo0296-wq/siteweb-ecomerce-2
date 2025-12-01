@@ -22,6 +22,7 @@ import {
   Settings,
   LogOut,
   ShoppingBag,
+  CheckSquare,
 } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 
@@ -30,6 +31,11 @@ const menuItems = [
     title: "Tableau de bord",
     url: "/admin",
     icon: LayoutDashboard,
+  },
+  {
+    title: "Confirmation",
+    url: "/admin/confirmation",
+    icon: CheckSquare,
   },
   {
     title: "Commandes",

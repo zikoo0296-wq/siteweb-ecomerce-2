@@ -18,7 +18,7 @@ export function ProductCard({ product }: ProductCardProps) {
 
   return (
     <Card className="group overflow-hidden hover-elevate transition-all duration-300" data-testid={`card-product-${product.id}`}>
-      <Link href={`/product/${product.id}`}>
+      <Link href={`/products/${product.id}`}>
         <div className="relative aspect-[4/3] overflow-hidden bg-muted">
           {mainImage ? (
             <img
@@ -62,7 +62,7 @@ export function ProductCard({ product }: ProductCardProps) {
       </Link>
       
       <CardContent className="p-4 space-y-3">
-        <Link href={`/product/${product.id}`}>
+        <Link href={`/products/${product.id}`}>
           <h3 className="font-semibold text-base line-clamp-2 hover:text-primary transition-colors" data-testid={`text-product-title-${product.id}`}>
             {product.title}
           </h3>
@@ -86,7 +86,7 @@ export function ProductCard({ product }: ProductCardProps) {
             )}
           </div>
           
-          <Link href={`/product/${product.id}`}>
+          <Link href={`/products/${product.id}`}>
             <Button 
               size="sm" 
               disabled={!inStock}
